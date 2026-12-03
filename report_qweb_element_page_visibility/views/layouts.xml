@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo>
     <template id="minimal_layout" inherit_id="web.minimal_layout" priority="100">
         <script t-if="subst" position="replace">
@@ -45,7 +46,7 @@
                             elt.style.display = (vars.sitepage === vars.sitepages) ? "inherit" : "none";
                         },
                         'single-page': function (elt) {
-                            elt.style.display = (vars.sitepages === 1) ? "inherit" : "none";
+                            elt.style.display = (parseInt(vars.sitepages, 10) === 1) ? "inherit" : "none";
                         },
                         'multi-page': function (elt) {
                             elt.style.display = (vars.sitepages > 1) ? "inherit" : "none";

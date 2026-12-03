@@ -11,5 +11,5 @@
     "application": False,
     "installable": True,
     "data": ["views/layouts.xml"],
-    "depends": ["web"],
+    "depends": ["web", "base_report_wkhtmltox"],
 }
